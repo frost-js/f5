@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from '#unit';
 import Vector from '../../src/vector.js';
 
 test.describe('Vector', () => {
