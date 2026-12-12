@@ -62,7 +62,7 @@ Load the bundle from your own copy or a CDN:
 
 The UMD bundle exposes `globalThis.F5`.
 
-The package root resolves to the prebuilt ESM bundle. Published files under `dist/` and `src/` are also available through matching package subpaths.
+Import JavaScript from the package root for the public API. It resolves to the prebuilt ESM bundle. You can also import published files under `dist/` and `src/` directly. Internal source paths may change between releases.
 
 ## Usage
 
@@ -337,6 +337,8 @@ npm run build
 `npm test` rebuilds the bundles, runs the geometry and lifecycle unit tests once, then runs the browser suite in Chromium, Firefox, and WebKit. Both suites use Playwright. `npm run test:unit` runs without a browser or web server. `npm run test:browser` runs against the existing bundles, so rebuild after changing source files.
 
 After building, `npm run test:coverage` runs Chromium tests and writes coverage reports to `coverage/`.
+
+The test server uses port `3003` by default. Set `PORT` to use a different port.
 
 `npm run test:headed` and `npm run test:ui` also use the existing bundles and open headed browsers or the Playwright UI.
 

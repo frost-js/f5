@@ -880,8 +880,7 @@ var Vector = class Vector {
 	* @returns {Vector} A new Vector.
 	*/
 	clone() {
-		const VectorClass = this.constructor;
-		return new VectorClass(this.x, this.y);
+		return new this.constructor(this.x, this.y);
 	}
 	/**
 	* Calculates the distance to another Vector.
