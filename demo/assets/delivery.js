@@ -5,17 +5,23 @@ const playButton = document.getElementById('toggle-playback');
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const routes = [
     {
-        name: 'Market loop', color: '#2563eb', speed: 55,
+        name: 'Market loop',
+        color: '#2563eb',
+        speed: 55,
         points: [[80, 80], [400, 80], [400, 240], [240, 240], [240, 400], [80, 400], [80, 80]],
         stops: ['Depot', 'North market', 'Bakery', 'Town square', 'South market', 'West gate', 'Depot'],
     },
     {
-        name: 'Riverside loop', color: '#c2410c', speed: 45,
+        name: 'Riverside loop',
+        color: '#c2410c',
+        speed: 45,
         points: [[720, 80], [560, 80], [560, 240], [720, 240], [720, 400], [400, 400], [400, 80], [720, 80]],
         stops: ['East depot', 'Library', 'Garden', 'Riverside café', 'East gate', 'South square', 'North market', 'East depot'],
     },
     {
-        name: 'Studio loop', color: '#0d9488', speed: 65,
+        name: 'Studio loop',
+        color: '#0d9488',
+        speed: 65,
         points: [[80, 240], [240, 240], [240, 80], [560, 80], [560, 400], [240, 400], [240, 240], [80, 240]],
         stops: ['West depot', 'Town square', 'Studios', 'Library', 'South garden', 'South market', 'Town square', 'West depot'],
     },
