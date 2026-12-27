@@ -51,7 +51,11 @@
         "test:unit": "playwright test --config=playwright.unit.config.js --forbid-only"
     },
     "browserslist": [
-        "baseline newly available"
+        "chrome >= 111",
+        "edge >= 111",
+        "firefox >= 114",
+        "safari >= 16.4",
+        "ios_saf >= 16.4"
     ],
     "devDependencies": {
         "@fr0st/eslint-config": "^6.0.2",
