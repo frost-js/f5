@@ -1,6 +1,6 @@
 {
     "name": "@fr0st/f5",
-    "version": "3.0.1",
+    "version": "4.0.0",
     "private": false,
     "description": "Lightweight 2D canvas drawing, animation, paths, shapes, and vector mathematics.",
     "keywords": [
@@ -58,7 +58,7 @@
         "ios_saf >= 16.4"
     ],
     "devDependencies": {
-        "@fr0st/eslint-config": "^6.0.2",
+        "@fr0st/eslint-config": "^7.0.0",
         "@playwright/test": "^1.66.1",
         "eslint": "^10.17.0",
         "monocart-reporter": "^2.15.2",

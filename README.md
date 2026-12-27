@@ -43,7 +43,7 @@ Import the minified ESM bundle directly from a CDN:
 
 ```html
 <script type="module">
-    import { Canvas, CanvasContext, Path, Shape, Vector } from 'https://cdn.jsdelivr.net/npm/@fr0st/f5@3/dist/f5.esm.min.js';
+    import { Canvas, CanvasContext, Path, Shape, Vector } from 'https://cdn.jsdelivr.net/npm/@fr0st/f5@4/dist/f5.esm.min.js';
 </script>
 ```
 
@@ -54,7 +54,7 @@ Load the bundle from your own copy or a CDN:
 ```html
 <script src="/path/to/dist/f5.min.js"></script>
 <!-- or -->
-<script src="https://cdn.jsdelivr.net/npm/@fr0st/f5@3/dist/f5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fr0st/f5@4/dist/f5.min.js"></script>
 <script>
     const { Canvas, CanvasContext, Path, Shape, Vector } = globalThis.F5;
 </script>
