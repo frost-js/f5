@@ -116,14 +116,7 @@ const sketch = Sketch.attach(document.body, 600, 400);
 
 ### CanvasContext
 
-Drawing options are resolved in this order:
-
-1. `CanvasContext.defaults`
-2. Options passed to the constructor
-
-Each context copies the defaults and applies its own options. `getOptions()` returns a copy of the active options, and `reset()` restores the current shared defaults.
-
-`CanvasContext.defaults` may be customized before creating instances. See [src/canvas-context.js](./src/canvas-context.js) for the complete defaults.
+Set `CanvasContext.defaults` before creating a context. Constructor options override those defaults. `getOptions()` returns a copy of the active options, and `reset()` restores the current shared defaults.
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -147,7 +140,7 @@ The fourth argument to the constructor or `Canvas.attach()` accepts lifecycle op
 | --- | --- | --- | --- |
 | `runtime` | `object` | `{}` | Optional timing, animation scheduling, and global input overrides. |
 
-By default, timing and events use the canvas element's owning window. A custom runtime may supply `now()` in milliseconds, `requestAnimationFrame(callback)`, `cancelAnimationFrame(id)`, and `eventTarget`. Supply matching scheduling and cancellation functions together. Custom event targets must support the `addEventListener` `signal` option. See [src/canvas.js](./src/canvas.js) for the runtime contract.
+By default, timing and events use the canvas element's owning window. A custom runtime may supply `now()` in milliseconds, `requestAnimationFrame(callback)`, `cancelAnimationFrame(id)`, and `eventTarget`. Supply matching scheduling and cancellation functions together. Custom event targets must support the `addEventListener` `signal` option.
 
 ## Methods
 
@@ -326,23 +319,9 @@ Applications handle `prefers-reduced-motion`. Check the preference when creating
 
 ## Development
 
-Install dependencies with `npm ci`, then install Playwright browsers with `npx playwright install --with-deps`.
+From a source checkout, run `npm ci` and `npm run build`, then open [the demo](./demo/index.html) in your browser. The demo loads Frost UI styles from jsDelivr.
 
-```bash
-npm test
-npm run lint
-npm run build
-```
-
-`npm test` rebuilds the bundles, runs the geometry and lifecycle unit tests once, then runs the browser suite in Chromium, Firefox, and WebKit. Both suites use Playwright. `npm run test:unit` runs without a browser or web server. `npm run test:browser` runs against the existing bundles, so rebuild after changing source files.
-
-After building, `npm run test:coverage` runs the unit and Chromium tests and writes combined coverage reports to `coverage/`.
-
-The test server uses port `3003` by default. Set `PORT` to use a different port.
-
-`npm run test:headed` and `npm run test:ui` also use the existing bundles and open headed browsers or the Playwright UI.
-
-After building, open [`demo/index.html`](./demo/index.html) in your browser. The demo uses the local build and loads Frost UI styles from jsDelivr.
+See [Contributing](./CONTRIBUTING.md) for linting and test instructions.
 
 ## License
 
